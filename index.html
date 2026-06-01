@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autók Világa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #1e1e1e;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .car-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .car-card {
+            background: white;
+            border-radius: 10px;
+            width: 280px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .car-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .car-card h3 {
+            margin: 15px;
+        }
+
+        .car-card p {
+            margin: 15px;
+        }
+
+        footer {
+            background-color: #1e1e1e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🚗 Autók Világa</h1>
+    <p>Ismerd meg a legnépszerűbb autókat!</p>
+</header>
+
+<nav>
+    <a href="#autok">Autók</a>
+    <a href="#rolunk">Rólunk</a>
+</nav>
+
+<section id="autok">
+    <h2>Népszerű modellek</h2>
+
+    <div class="car-container">
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e" alt="BMW">
+            <h3>BMW M4</h3>
+            <p>Sportos megjelenés és nagy teljesítmény.</p>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Audi">
+            <h3>Audi RS6</h3>
+            <p>Luxus és erő tökéletes kombinációja.</p>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7" alt="Mercedes">
+            <h3>Mercedes AMG GT</h3>
+            <p>Elegáns dizájn és kiemelkedő vezetési élmény.</p>
+        </div>
+    </div>
+</section>
+
+<section id="rolunk">
+    <h2>Rólunk</h2>
+    <p>
+        Ez a weboldal az autók szerelmeseinek készült. Itt bemutatjuk a világ
+        legismertebb és legnépszerűbb autóit.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Autók Világa</p>
+</footer>
+
+</body>
+</html>
